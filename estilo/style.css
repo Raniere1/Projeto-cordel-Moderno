@@ -74,7 +74,7 @@ header > h2 > a:hover {
 }
 
 .container-fundo-image#d1 {
-  background-image: url(imagens/background001.jpg);
+  background-image: url(../imagens/background001.jpg);
   background-color: antiquewhite;
   background-size: cover;
   background-position: center;
@@ -82,7 +82,7 @@ header > h2 > a:hover {
 }
 
 .container-fundo-image#d2 {
-  background-image: url(imagens/background002.jpg);
+  background-image: url(../imagens/background002.jpg);
   background-color: antiquewhite;
   background-size: cover;
   background-position: center;
